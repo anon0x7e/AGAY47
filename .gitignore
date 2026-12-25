@@ -1,0 +1,6 @@
+# Never commit personal logs, game saves or local backups.
+*.log
+*.bak
+AGAY47-backup-*/
+__pycache__/
+dist/
